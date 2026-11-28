@@ -248,6 +248,14 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
 .ac-steps li strong{color:var(--white);font-weight:600}
 .ac-note{font-size:.72rem;color:var(--text-dim);margin-top:.6rem}
 
+/* GUIAS */
+.guide-grid{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.guide{display:block;height:100%;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:.9rem 1rem;transition:border-color .15s}
+.guide:hover{border-color:rgba(59,130,246,.35)}
+.guide b{display:block;color:var(--white);font-weight:600;font-size:.95rem;margin-bottom:.2rem}
+.guide span{font-size:.84rem;color:var(--text);line-height:1.5}
+@media(max-width:640px){.guide-grid{grid-template-columns:1fr}}
+
 /* COMPARATIVA */
 .cmp-wrap{overflow-x:auto}
 .cmp-table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:560px}
@@ -295,9 +303,9 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
       "areaServed": { "@type": "Country", "name": "Chile" },
       "description": "Monitoreo continuo de filtraciones de credenciales y datos personales asociados a dominios, correos y RUT de la organización. Apoyo a las medidas de seguridad que pide la Ley 21.719 de Protección de Datos Personales en Chile.",
       "offers": [
-        { "@type": "Offer", "name": "B\u00e1sico", "price": "45000", "priceCurrency": "CLP", "description": "Monitoreo de 1 dominio, alertas por email, dashboard de exposici\u00f3n y reporte mensual." },
-        { "@type": "Offer", "name": "Profesional", "price": "69000", "priceCurrency": "CLP", "description": "Hasta 5 dominios, API REST y webhooks, b\u00fasqueda por dominio, email y RUT, reportes PDF." },
-        { "@type": "Offer", "name": "Enterprise", "description": "Dominios ilimitados, respuesta prioritaria en horario h\u00e1bil, informes con fecha, origen y acciones tomadas en cada hallazgo y account manager dedicado." }
+        { "@type": "Offer", "name": "B\u00e1sico", "price": "45000", "priceCurrency": "CLP", "description": "Vigilancia diaria de 1 dominio, aviso por correo con pasos a seguir y resumen mensual." },
+        { "@type": "Offer", "name": "Profesional", "price": "69000", "priceCurrency": "CLP", "description": "Hasta 5 dominios, avisos a varias personas, reporte mensual en PDF y ayuda por WhatsApp." },
+        { "@type": "Offer", "name": "Enterprise", "description": "Dominios ilimitados, historial de cada hallazgo, reuni\u00f3n mensual y contacto fijo con respuesta prioritaria." }
       ]
     }
   ]
@@ -480,18 +488,18 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
     <thead><tr><th>Plan</th><th>Incluye</th><th>Precio</th></tr></thead>
     <tbody>
       <tr>
-        <td><div class="plan-name">Básico</div><div class="plan-sub">Monitoreo esencial para PyMEs</div></td>
-        <td><ul><li>Monitoreo de 1 dominio</li><li>Alertas por email</li><li>Dashboard de exposición</li><li>Reporte mensual</li></ul></td>
+        <td><div class="plan-name">Básico</div><div class="plan-sub">Para una PyME con un solo dominio</div></td>
+        <td><ul><li>Vigilamos tu dominio (ej: tuempresa.cl) todos los días</li><li>Te avisamos por correo apenas aparece una contraseña filtrada</li><li>Cada aviso trae los pasos a seguir, en palabras simples</li><li>Resumen mensual de cómo va tu empresa</li></ul></td>
         <td><span class="plan-price">$45.000 <span>CLP/mes</span></span></td>
       </tr>
       <tr>
-        <td><div class="plan-name">Profesional</div><div class="plan-sub">Integración y cobertura ampliada</div></td>
-        <td><ul><li>Hasta 5 dominios</li><li>API REST + webhooks</li><li>Búsqueda por dominio, email y RUT</li><li>Reportes PDF para compliance</li></ul></td>
+        <td><div class="plan-name">Profesional</div><div class="plan-sub">Para empresas con varias marcas o sitios</div></td>
+        <td><ul><li>Todo lo del plan Básico</li><li>Hasta 5 dominios</li><li>Avisos a más de una persona del equipo</li><li>Reporte mensual en PDF, listo para gerencia o auditoría</li><li>Te ayudamos por WhatsApp a resolver cada alerta</li></ul></td>
         <td><span class="plan-price">$69.000 <span>CLP/mes</span></span></td>
       </tr>
       <tr>
-        <td><div class="plan-name">Enterprise</div><div class="plan-sub">Cobertura ampliada para organizaciones con exigencias regulatorias</div></td>
-        <td><ul><li>Dominios ilimitados</li><li>Respuesta prioritaria en horario hábil</li><li>Informes con fecha, origen y acciones tomadas en cada hallazgo</li><li>Account manager dedicado</li></ul></td>
+        <td><div class="plan-name">Enterprise</div><div class="plan-sub">Para organizaciones grandes o con auditorías</div></td>
+        <td><ul><li>Todo lo del plan Profesional</li><li>Todos los dominios que necesites</li><li>Historial de cada hallazgo: fecha, origen y qué se hizo</li><li>Reunión mensual para revisar resultados</li><li>Una persona de contacto fija, con respuesta prioritaria en horario hábil</li></ul></td>
         <td><a href="mailto:contacto@datalert.cl" class="plan-contact">Contactar →</a></td>
       </tr>
     </tbody>
@@ -527,6 +535,19 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
       </li>
     </ul>
   </div>
+</section>
+
+<hr class="sep">
+
+<section class="section" id="guias">
+  <h2>Aprende a proteger tu empresa</h2>
+  <p class="lead">Guías cortas, sin tecnicismos, para entender los riesgos más comunes y qué hacer con ellos.</p>
+  <ul class="guide-grid">
+    <li><a class="guide" href="/triada-de-la-seguridad.html"><b>La tríada de la seguridad</b><span>Confidencialidad, integridad y disponibilidad explicadas con ejemplos reales de PyMEs.</span></a></li>
+    <li><a class="guide" href="/codigos-otp.html"><b>Códigos OTP</b><span>Por qué la verificación en dos pasos te protege y por qué nunca debes compartir el código.</span></a></li>
+    <li><a class="guide" href="/verificar-datos-filtrados.html"><b>¿Mis datos fueron filtrados?</b><span>Cómo revisarlo y qué hacer si aparecen tus credenciales.</span></a></li>
+    <li><a class="guide" href="/brecha-de-seguridad.html"><b>Qué hacer ante una brecha</b><span>Los primeros pasos para contener un incidente y limitar el daño.</span></a></li>
+  </ul>
 </section>
 
 <hr class="sep">
@@ -593,6 +614,10 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
     <a href="/verificar-datos-filtrados.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px">Verificar datos filtrados</a>
     &nbsp;·&nbsp;
     <a href="/brecha-de-seguridad.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px">Brecha de seguridad</a>
+    &nbsp;·&nbsp;
+    <a href="/triada-de-la-seguridad.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px">Tríada de la seguridad</a>
+    &nbsp;·&nbsp;
+    <a href="/codigos-otp.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px">Códigos OTP</a>
     &nbsp;·&nbsp;
     <a href="/privacidad.html" style="color:var(--text-dim);text-decoration:underline;text-underline-offset:2px">Política de Privacidad</a>
     &nbsp;·&nbsp;

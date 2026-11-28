@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Qué es la tríada de la seguridad de la información (confidencialidad, integridad y disponibilidad), con ejemplos reales para PyMEs en Chile y cómo protegerla paso a paso.">
+<meta name="keywords" content="triada de la seguridad, triada CIA, confidencialidad integridad disponibilidad, seguridad de la información, principios de seguridad informática, ciberseguridad pymes chile">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://datalert.cl/triada-de-la-seguridad.html">
+<title>La tríada de la seguridad: confidencialidad, integridad y disponibilidad — Datalert</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "La tríada de la seguridad: confidencialidad, integridad y disponibilidad",
+      "description": "Explicación simple de la tríada CIA con ejemplos para empresas en Chile.",
+      "author": {"@type": "Organization", "name": "Datalert", "url": "https://datalert.cl"},
+      "publisher": {"@type": "Organization", "name": "Datalert"},
+      "datePublished": "2026-11-28",
+      "inLanguage": "es-CL",
+      "mainEntityOfPage": "https://datalert.cl/triada-de-la-seguridad.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es la tríada de la seguridad?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Es el modelo base de la seguridad de la información. Dice que la información está protegida cuando cumple tres condiciones: confidencialidad (solo la ven quienes deben), integridad (nadie la altera sin permiso) y disponibilidad (está accesible cuando se necesita)."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué se llama tríada CIA?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Por sus iniciales en inglés: Confidentiality, Integrity y Availability. No tiene relación con la agencia estadounidense."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué principio rompe una contraseña filtrada?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Los tres. Con una contraseña válida, un atacante puede leer información (confidencialidad), modificarla o enviar correos falsos (integridad) y bloquear o cifrar sistemas (disponibilidad)."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#09090b;--surface:#0e0e10;--border:#1c1c20;--text:#a1a1aa;--text-dim:#52525b;--white:#f4f4f5;--font:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;--max-w:720px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;padding:2rem 1.5rem 4rem}
+a{color:var(--white);text-decoration:underline;text-underline-offset:2px}
+a:hover{opacity:.8}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--text-dim);text-decoration:none;margin-bottom:2rem}
+.back:hover{color:var(--white)}
+.container{max-width:var(--max-w);margin:0 auto}
+h1{font-size:1.8rem;font-weight:700;color:var(--white);margin-bottom:.5rem;letter-spacing:-.02em;line-height:1.2}
+h2{font-size:1.2rem;font-weight:600;color:var(--white);margin-top:2.5rem;margin-bottom:.5rem}
+p,li{margin-bottom:.8rem}
+ul,ol{padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.subtitle{font-size:1rem;color:var(--text);margin-bottom:2rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.2rem 1.4rem;margin:1.5rem 0}
+.card h3{font-size:1rem;font-weight:600;color:var(--white);margin-bottom:.4rem}
+.card p:last-child{margin-bottom:0}
+.cta{display:inline-block;margin-top:2rem;padding:.7rem 1.4rem;background:var(--white);color:var(--bg);border-radius:6px;font-weight:600;font-size:.95rem;text-decoration:none}
+.cta:hover{opacity:.9}
+strong{color:var(--white);font-weight:600}
+.related{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="container">
+
+<a href="/" class="back">← Volver a Datalert</a>
+
+<h1>La tríada de la seguridad: confidencialidad, integridad y disponibilidad</h1>
+<p class="subtitle">Casi todo en ciberseguridad se resume en tres preguntas: ¿quién puede ver tu información?, ¿alguien la puede cambiar sin permiso?, y ¿la tienes cuando la necesitas? Esa es la tríada de la seguridad.</p>
+
+<h2>¿Qué es la tríada de la seguridad?</h2>
+<p>Es el modelo base de la seguridad de la información. También se conoce como <strong>tríada CIA</strong>, por sus iniciales en inglés (<em>Confidentiality, Integrity, Availability</em>). Dice que tu información está protegida solo si cumple las tres condiciones al mismo tiempo. Si falla una, hay un problema de seguridad, aunque las otras dos estén bien.</p>
+<p>Estándares como ISO/IEC 27001 y la mayoría de las normas de protección de datos se construyen sobre estos tres principios.</p>
+
+<div class="card">
+<h3>1. Confidencialidad: solo la ve quien debe verla</h3>
+<p>La información está disponible solo para las personas autorizadas. Se rompe cuando alguien sin permiso accede a ella.</p>
+<p><strong>Ejemplo:</strong> un atacante entra al correo de tu contador con una contraseña filtrada y descarga las liquidaciones de sueldo de todo el equipo.</p>
+<p><strong>Cómo se protege:</strong> contraseñas únicas, verificación en dos pasos, permisos mínimos (cada persona accede solo a lo que necesita) y cifrado de equipos y respaldos.</p>
+</div>
+
+<div class="card">
+<h3>2. Integridad: nadie la cambia sin permiso</h3>
+<p>La información es exacta y completa, y solo la modifican quienes deben hacerlo. Se rompe cuando alguien la altera, aunque no la robe.</p>
+<p><strong>Ejemplo:</strong> desde una cuenta comprometida, el atacante cambia el número de cuenta bancaria en una factura y tu cliente le paga a él. Es uno de los fraudes más comunes contra PyMEs.</p>
+<p><strong>Cómo se protege:</strong> registro de cambios, confirmar por teléfono cualquier cambio de datos bancarios, firmas digitales y control de quién puede editar qué.</p>
+</div>
+
+<div class="card">
+<h3>3. Disponibilidad: está ahí cuando la necesitas</h3>
+<p>Los sistemas y datos funcionan y se pueden usar cuando hace falta. Se rompe cuando algo los bloquea, los borra o los deja caídos.</p>
+<p><strong>Ejemplo:</strong> un ransomware cifra el servidor con el sistema de ventas y la empresa no puede facturar durante una semana.</p>
+<p><strong>Cómo se protege:</strong> respaldos automáticos guardados fuera de la red principal, probar que esos respaldos se pueden restaurar, y mantener actualizados los equipos.</p>
+</div>
+
+<h2>Una contraseña filtrada rompe los tres principios</h2>
+<p>Con una credencial válida, un atacante no necesita "hackear" nada: entra por la puerta. Desde ahí puede <strong>leer</strong> información (confidencialidad), <strong>modificarla</strong> o mandar correos falsos en nombre de la empresa (integridad) y <strong>bloquear</strong> o cifrar los sistemas (disponibilidad).</p>
+<p>Por eso detectar a tiempo que una contraseña de tu equipo se filtró es una de las medidas que más protege los tres principios a la vez.</p>
+
+<a href="/" class="cta">Revisa gratis si tu dominio tiene contraseñas filtradas</a>
+
+<h2>Lista rápida para una PyME</h2>
+<ul>
+<li><strong>Confidencialidad:</strong> activa la verificación en dos pasos en el correo y en el banco. Revisa quién tiene acceso a las carpetas compartidas.</li>
+<li><strong>Integridad:</strong> acuerda con tus clientes que nunca cambiarás tus datos bancarios por correo sin confirmarlo por teléfono.</li>
+<li><strong>Disponibilidad:</strong> configura un respaldo automático y prueba restaurarlo al menos una vez al año.</li>
+<li><strong>Las tres:</strong> usa un gestor de contraseñas y vigila si las credenciales de tu dominio aparecen en filtraciones.</li>
+</ul>
+
+<h2>Preguntas frecuentes</h2>
+<h3 style="color:var(--white);font-size:1rem;margin-top:1rem">¿Por qué se llama tríada CIA?</h3>
+<p>Por las iniciales en inglés de los tres principios. No tiene relación con la agencia de inteligencia estadounidense.</p>
+<h3 style="color:var(--white);font-size:1rem;margin-top:1rem">¿Cuál de los tres es el más importante?</h3>
+<p>Depende del negocio. Para una clínica pesa mucho la confidencialidad; para una tienda online, la disponibilidad; para una empresa que paga a proveedores, la integridad. Lo correcto es cuidar los tres.</p>
+
+<p class="related">Sigue leyendo: <a href="/codigos-otp.html">Qué son los códigos OTP y por qué nunca debes compartirlos</a> · <a href="/brecha-de-seguridad.html">Qué hacer ante una brecha de seguridad</a></p>
+
+</div>
+</body>
+</html>

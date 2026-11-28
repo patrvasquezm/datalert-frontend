@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Qué es un código OTP, por qué protege tus cuentas aunque te roben la contraseña, cuál tipo es más seguro (SMS, app o llave física) y por qué nunca debes compartirlo con nadie.">
+<meta name="keywords" content="codigo OTP, que es OTP, clave dinamica, verificacion en dos pasos, autenticacion de dos factores, 2FA, codigo de verificacion whatsapp, estafa codigo sms chile">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://datalert.cl/codigos-otp.html">
+<title>Códigos OTP: qué son y por qué nunca debes compartirlos — Datalert</title>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Códigos OTP: qué son y por qué nunca debes compartirlos",
+      "description": "Guía simple sobre los códigos OTP y la verificación en dos pasos, con los fraudes más comunes en Chile.",
+      "author": {"@type": "Organization", "name": "Datalert", "url": "https://datalert.cl"},
+      "publisher": {"@type": "Organization", "name": "Datalert"},
+      "datePublished": "2026-11-28",
+      "inLanguage": "es-CL",
+      "mainEntityOfPage": "https://datalert.cl/codigos-otp.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es un código OTP?",
+          "acceptedAnswer": {"@type": "Answer", "text": "OTP significa One-Time Password, o contraseña de un solo uso. Es un código temporal, normalmente de 6 dígitos, que se usa además de tu contraseña para confirmar que eres tú. Sirve una sola vez y caduca en segundos o minutos."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un banco o empresa me puede pedir el código OTP por teléfono?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Ninguna institución legítima te va a pedir un código OTP por teléfono, correo o WhatsApp. Si alguien lo pide, es una estafa."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de OTP es más seguro?",
+          "acceptedAnswer": {"@type": "Answer", "text": "De más a menos seguro: llaves físicas y passkeys, apps autenticadoras, y al final los códigos por SMS o correo. Cualquiera de ellos es mucho mejor que no tener verificación en dos pasos."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si compartí un código OTP?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Entra de inmediato a la cuenta desde un dispositivo de confianza, cambia la contraseña, cierra todas las sesiones abiertas y revisa si se agregaron dispositivos o correos de recuperación. Si es una cuenta bancaria, llama al banco al número oficial."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#09090b;--surface:#0e0e10;--border:#1c1c20;--text:#a1a1aa;--text-dim:#52525b;--white:#f4f4f5;--font:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;--max-w:720px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;padding:2rem 1.5rem 4rem}
+a{color:var(--white);text-decoration:underline;text-underline-offset:2px}
+a:hover{opacity:.8}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--text-dim);text-decoration:none;margin-bottom:2rem}
+.back:hover{color:var(--white)}
+.container{max-width:var(--max-w);margin:0 auto}
+h1{font-size:1.8rem;font-weight:700;color:var(--white);margin-bottom:.5rem;letter-spacing:-.02em;line-height:1.2}
+h2{font-size:1.2rem;font-weight:600;color:var(--white);margin-top:2.5rem;margin-bottom:.5rem}
+p,li{margin-bottom:.8rem}
+ul,ol{padding-left:1.2rem}
+li{margin-bottom:.4rem}
+.subtitle{font-size:1rem;color:var(--text);margin-bottom:2rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.2rem 1.4rem;margin:1.5rem 0}
+.card h3{font-size:1rem;font-weight:600;color:var(--white);margin-bottom:.4rem}
+.card p:last-child{margin-bottom:0}
+.warn{border-left:3px solid #ef4444}
+.cta{display:inline-block;margin-top:2rem;padding:.7rem 1.4rem;background:var(--white);color:var(--bg);border-radius:6px;font-weight:600;font-size:.95rem;text-decoration:none}
+.cta:hover{opacity:.9}
+strong{color:var(--white);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0}
+th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--text-dim);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em}
+td:first-child{color:var(--white);font-weight:500}
+.related{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="container">
+
+<a href="/" class="back">← Volver a Datalert</a>
+
+<h1>Códigos OTP: qué son y por qué nunca debes compartirlos</h1>
+<p class="subtitle">Ese código de 6 dígitos que te llega por SMS o aparece en una app es lo único que separa tu cuenta de un atacante que ya tiene tu contraseña.</p>
+
+<h2>¿Qué es un código OTP?</h2>
+<p>OTP significa <em>One-Time Password</em>, o <strong>contraseña de un solo uso</strong>. Es un código temporal que se pide además de tu contraseña para confirmar que eres tú. Sirve una sola vez y caduca en segundos o minutos. En Chile muchos bancos lo llaman <strong>clave dinámica</strong>.</p>
+<p>Usar contraseña más código OTP se llama <strong>verificación en dos pasos</strong> o autenticación de dos factores (2FA): algo que sabes (la contraseña) y algo que tienes (tu celular o una llave).</p>
+
+<h2>¿Por qué es tan importante?</h2>
+<p>Las contraseñas se filtran todo el tiempo: por malware que las roba del navegador, por sitios hackeados o porque se repiten en varios servicios. Cuando eso pasa, el atacante tiene la mitad de lo que necesita.</p>
+<p>Con la verificación en dos pasos activada, esa contraseña robada <strong>no alcanza</strong> para entrar. El atacante necesita también el código, que llega a tu celular y cambia cada vez. Por eso los delincuentes ya no solo roban contraseñas: ahora intentan convencerte de que <strong>tú</strong> les entregues el código.</p>
+
+<div class="card warn">
+<h3>Regla de oro: el código OTP no se comparte con nadie</h3>
+<p>Ningún banco, empresa, soporte técnico ni repartidor te va a pedir un código OTP por teléfono, correo o WhatsApp. Si alguien te lo pide, es una estafa. Siempre.</p>
+</div>
+
+<h2>Las estafas más comunes para robar el código</h2>
+<div class="card">
+<h3>El falso ejecutivo del banco</h3>
+<p>Te llaman diciendo que hay una compra sospechosa en tu cuenta y que, para "anularla", necesitan la clave dinámica que te acaba de llegar. En realidad, el código sirve para autorizar una transferencia o agregar un dispositivo nuevo.</p>
+</div>
+<div class="card">
+<h3>"Te envié un código por error"</h3>
+<p>Un contacto, o alguien que se hace pasar por uno, te escribe por WhatsApp pidiendo que le reenvíes un código que te llegó "por error". Es el código para registrar tu WhatsApp en otro teléfono. Si lo entregas, te roban la cuenta y la usan para pedir plata a tus contactos.</p>
+</div>
+<div class="card">
+<h3>La página falsa</h3>
+<p>Llegas a un sitio idéntico al de tu banco o al de Microsoft 365. Ingresas usuario, contraseña y el código OTP, y el atacante los usa en el sitio real en ese mismo momento. Revisa siempre la dirección del sitio antes de escribir un código.</p>
+</div>
+
+<h2>¿Qué tipo de OTP es más seguro?</h2>
+<table>
+<thead><tr><th>Tipo</th><th>Cómo funciona</th><th>Nivel</th></tr></thead>
+<tbody>
+<tr><td>Llave física o passkey</td><td>Un dispositivo USB/NFC o tu huella en el celular confirman que eres tú. No hay código que copiar.</td><td>El más seguro</td></tr>
+<tr><td>App autenticadora</td><td>Google Authenticator, Microsoft Authenticator o similar generan un código nuevo cada 30 segundos.</td><td>Muy bueno</td></tr>
+<tr><td>SMS o correo</td><td>Te llega un código por mensaje. Puede ser interceptado si clonan tu SIM o entran a tu correo.</td><td>Básico, pero mucho mejor que nada</td></tr>
+</tbody>
+</table>
+
+<h2>El OTP no lo resuelve todo</h2>
+<p>Algunos malware (los <em>infostealers</em>) no roban solo contraseñas: también roban las <strong>sesiones ya iniciadas</strong> del navegador. Con eso, el atacante entra sin pasar por el código OTP. Por eso, además de activar la verificación en dos pasos:</p>
+<ul>
+<li>Cierra las sesiones abiertas cuando sospeches algo.</li>
+<li>Mantén el antivirus y el navegador actualizados.</li>
+<li>Vigila si las credenciales de tu empresa aparecen en filtraciones: es la señal de que un equipo puede estar infectado.</li>
+</ul>
+
+<a href="/" class="cta">Revisa gratis si tu empresa tiene credenciales filtradas</a>
+
+<h2>Qué hacer si compartiste un código</h2>
+<ol>
+<li><strong>Entra a la cuenta de inmediato</strong> desde un dispositivo de confianza y cambia la contraseña.</li>
+<li><strong>Cierra todas las sesiones abiertas</strong> y revisa los dispositivos conectados.</li>
+<li><strong>Revisa el correo y teléfono de recuperación</strong>: el atacante puede haberlos cambiado.</li>
+<li>Si fue una cuenta bancaria, <strong>llama al banco</strong> al número oficial que aparece en tu tarjeta.</li>
+<li>Si fue WhatsApp, <strong>avisa a tus contactos</strong> que no respondan mensajes pidiendo dinero.</li>
+</ol>
+
+<h2>En la empresa: activa la verificación en dos pasos primero aquí</h2>
+<ul>
+<li><strong>Correo corporativo</strong> (Microsoft 365, Google Workspace): es la llave de todo lo demás.</li>
+<li><strong>Banca empresa</strong> y plataformas de pago.</li>
+<li><strong>Panel de administración del sitio web</strong> y del dominio.</li>
+<li><strong>Servicios en la nube</strong> y sistemas de facturación.</li>
+</ul>
+
+<p class="related">Sigue leyendo: <a href="/triada-de-la-seguridad.html">La tríada de la seguridad</a> · <a href="/verificar-datos-filtrados.html">Cómo saber si tus datos fueron filtrados</a></p>
+
+</div>
+</body>
+</html>
