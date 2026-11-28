@@ -224,6 +224,40 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
 .faq-item summary::after{content:'+';font-size:1.3rem;color:var(--text-dim);transition:transform .2s}
 .faq-item[open] summary::after{content:'−'}
 .faq-item p{padding:0 0 1rem;font-size:.92rem;color:var(--text);line-height:1.6}
+
+/* EJEMPLO DE ALERTA */
+.lead{font-size:.92rem;color:var(--text);max-width:620px;margin-bottom:1.2rem;line-height:1.6}
+.alert-card{background:var(--surface);border:1px solid var(--border);border-radius:6px;overflow:hidden;max-width:720px;font-size:.88rem}
+.ac-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:.7rem 1rem;border-bottom:1px solid var(--border)}
+.ac-title{font-weight:600;color:var(--white)}
+.ac-title span{display:block;font-size:.72rem;font-weight:400;color:var(--text-dim);margin-top:.1rem}
+.ac-body{padding:.9rem 1rem;border-bottom:1px solid var(--border);line-height:1.6}
+.ac-body strong{color:var(--white);font-weight:600}
+.ac-facts{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--border)}
+.ac-fact{padding:.6rem 1rem;border-right:1px solid var(--border)}
+.ac-fact:last-child{border-right:none}
+.ac-fact b{display:block;color:var(--white);font-weight:600;font-size:.85rem;font-variant-numeric:tabular-nums}
+.ac-fact small{font-size:.62rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:.05em}
+.ac-creds{list-style:none;border-bottom:1px solid var(--border)}
+.ac-creds li{display:flex;justify-content:space-between;gap:.8rem;padding:.45rem 1rem;border-bottom:1px solid var(--border);font-size:.78rem;font-variant-numeric:tabular-nums}
+.ac-creds li:last-child{border-bottom:none}
+.ac-creds code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--white);font-size:.76rem}
+.ac-creds span{color:var(--text-dim)}
+.ac-steps{padding:.9rem 1rem 1rem 2.4rem;line-height:1.7}
+.ac-steps li{padding-left:.2rem}
+.ac-steps li strong{color:var(--white);font-weight:600}
+.ac-note{font-size:.72rem;color:var(--text-dim);margin-top:.6rem}
+
+/* COMPARATIVA */
+.cmp-wrap{overflow-x:auto}
+.cmp-table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:560px}
+.cmp-table th{text-align:left;padding:.5rem .8rem;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--text-dim);border-bottom:1px solid #27272a}
+.cmp-table th.us{color:var(--white)}
+.cmp-table td{padding:.6rem .8rem;border-bottom:1px solid var(--border);color:var(--text);vertical-align:top;line-height:1.45}
+.cmp-table td:first-child{color:var(--white);font-weight:500}
+.cmp-table td.us{color:var(--white);background:rgba(59,130,246,.04)}
+.yes{color:var(--green)}.no{color:var(--text-dim)}.part{color:var(--yellow)}
+@media(max-width:640px){.ac-facts{grid-template-columns:1fr}.ac-fact{border-right:none;border-bottom:1px solid var(--border)}.ac-fact:last-child{border-bottom:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -259,11 +293,11 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
       "serviceType": "Monitoreo de filtraciones de credenciales",
       "provider": { "@id": "https://datalert.cl/#organization" },
       "areaServed": { "@type": "Country", "name": "Chile" },
-      "description": "Monitoreo continuo de filtraciones de credenciales y datos personales asociados a dominios, correos y RUT de la organización. Preparación para el cumplimiento de la Ley 21.719 de Protección de Datos Personales en Chile.",
+      "description": "Monitoreo continuo de filtraciones de credenciales y datos personales asociados a dominios, correos y RUT de la organización. Apoyo a las medidas de seguridad que pide la Ley 21.719 de Protección de Datos Personales en Chile.",
       "offers": [
         { "@type": "Offer", "name": "B\u00e1sico", "price": "45000", "priceCurrency": "CLP", "description": "Monitoreo de 1 dominio, alertas por email, dashboard de exposici\u00f3n y reporte mensual." },
         { "@type": "Offer", "name": "Profesional", "price": "69000", "priceCurrency": "CLP", "description": "Hasta 5 dominios, API REST y webhooks, b\u00fasqueda por dominio, email y RUT, reportes PDF." },
-        { "@type": "Offer", "name": "Enterprise", "description": "Dominios ilimitados, respuesta prioritaria en horario h\u00e1bil, informes con evidencia y trazabilidad para notificaciones regulatorias y account manager dedicado." }
+        { "@type": "Offer", "name": "Enterprise", "description": "Dominios ilimitados, respuesta prioritaria en horario h\u00e1bil, informes con fecha, origen y acciones tomadas en cada hallazgo y account manager dedicado." }
       ]
     }
   ]
@@ -303,7 +337,7 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
       "name": "¿Qué relación tiene Datalert con la Ley 21.719?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La Ley 21.719 de Protección de Datos Personales exige a las organizaciones en Chile notificar brechas de seguridad y documentar su respuesta. Datalert ayuda a detectar estas brechas de forma temprana y genera reportes que sirven como evidencia de gestión."
+        "text": "La Ley 21.719 exige medidas de seguridad proporcionales y notificar las vulneraciones de datos personales. Una credencial filtrada no es por sí sola una brecha, pero es la puerta de entrada más común. Datalert te avisa a tiempo para cerrarla y deja registro de lo que hiciste. No reemplaza la asesoría legal."
       }
     },
     {
@@ -326,6 +360,7 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
     <ul class="nav-links">
       <li><a href="#search">Consulta</a></li>
       <li><a href="#about">Plataforma</a></li>
+      <li><a href="#ejemplo">Ejemplo</a></li>
       <li><a href="#plans">Planes</a></li>
       <li><a href="#ley21719">Ley 21.719</a></li>
     </ul>
@@ -391,6 +426,54 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
 
 <hr class="sep">
 
+<section class="section" id="ejemplo">
+  <h2>Así se ve una alerta</h2>
+  <p class="lead">Cuando aparece algo nuevo, no te llega una planilla técnica. Te llega qué pasó, a quién afecta y qué hacer, en ese orden.</p>
+  <div class="alert-card">
+    <div class="ac-head">
+      <div class="ac-title">empresa-ejemplo.cl<span>Alerta generada hace 2 horas</span></div>
+      <span class="rb-badge critical">Urgente</span>
+    </div>
+    <div class="ac-body">Las credenciales de <strong>2 personas de tu equipo</strong> aparecieron en un registro de malware que roba contraseñas del navegador (<em>infostealer</em>). Incluyen acceso al <strong>correo corporativo</strong> y al <strong>panel de administración del sitio web</strong>.</div>
+    <div class="ac-facts">
+      <div class="ac-fact"><small>Cuentas afectadas</small><b>2</b></div>
+      <div class="ac-fact"><small>Servicios</small><b>Correo · Panel web</b></div>
+      <div class="ac-fact"><small>Publicado</small><b>Hace 1 día</b></div>
+    </div>
+    <ul class="ac-creds">
+      <li><code>ma•••@empresa-ejemplo.cl</code><span>correo · contraseña <code>Pr••••••</code></span></li>
+      <li><code>ad•••@empresa-ejemplo.cl</code><span>panel web · contraseña <code>Ad••••••</code></span></li>
+    </ul>
+    <ol class="ac-steps">
+      <li><strong>Cambia ambas contraseñas hoy</strong>, y en cualquier otro servicio donde se repitan.</li>
+      <li><strong>Cierra las sesiones abiertas</strong> del correo y del panel web.</li>
+      <li><strong>Activa la verificación en dos pasos</strong> en las dos cuentas.</li>
+      <li><strong>Revisa con antivirus el equipo</strong> de esas personas: el malware puede seguir ahí.</li>
+    </ol>
+  </div>
+  <p class="ac-note">Ejemplo ilustrativo. No corresponde a una empresa ni a personas reales.</p>
+</section>
+
+<hr class="sep">
+
+<section class="section" id="comparativa">
+  <h2>Qué ves con cada opción</h2>
+  <div class="cmp-wrap">
+    <table class="cmp-table">
+      <thead><tr><th></th><th>Buscar en Google</th><th>Herramientas gratuitas</th><th class="us">Datalert</th></tr></thead>
+      <tbody>
+        <tr><td>Filtraciones de sitios conocidos</td><td><span class="part">Solo las que salen en noticias</span></td><td><span class="yes">Sí</span></td><td class="us"><span class="yes">Sí</span></td></tr>
+        <tr><td>Contraseñas robadas por malware</td><td><span class="no">No</span></td><td><span class="part">Parcial</span></td><td class="us"><span class="yes">Sí, revisión continua</span></td></tr>
+        <tr><td>Foco en dominios .cl y búsqueda por RUT</td><td><span class="no">No</span></td><td><span class="no">No</span></td><td class="us"><span class="yes">Sí</span></td></tr>
+        <tr><td>Aviso automático</td><td><span class="no">No</span></td><td><span class="part">Sí, en inglés y sin guía</span></td><td class="us"><span class="yes">Sí, en español y con pasos a seguir</span></td></tr>
+        <tr><td>Reporte para tu empresa</td><td><span class="no">No</span></td><td><span class="no">No</span></td><td class="us"><span class="yes">Sí, con fecha y origen de cada hallazgo</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<hr class="sep">
+
 <section class="section" id="plans">
   <h2>Planes</h2>
   <table class="plan-table">
@@ -408,7 +491,7 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
       </tr>
       <tr>
         <td><div class="plan-name">Enterprise</div><div class="plan-sub">Cobertura ampliada para organizaciones con exigencias regulatorias</div></td>
-        <td><ul><li>Dominios ilimitados</li><li>Respuesta prioritaria en horario hábil</li><li>Informes con evidencia y trazabilidad para tus notificaciones regulatorias</li><li>Account manager dedicado</li></ul></td>
+        <td><ul><li>Dominios ilimitados</li><li>Respuesta prioritaria en horario hábil</li><li>Informes con fecha, origen y acciones tomadas en cada hallazgo</li><li>Account manager dedicado</li></ul></td>
         <td><a href="mailto:contacto@datalert.cl" class="plan-contact">Contactar →</a></td>
       </tr>
     </tbody>
@@ -421,20 +504,21 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
   <h2>Ley 21.719 — Protección de Datos Personales</h2>
   <div class="about-grid">
     <div class="about-left">
-      <p>Desde <strong>diciembre de 2026</strong>, la <strong>Ley 21.719</strong> obliga a todas las organizaciones en Chile a notificar brechas de seguridad que afecten datos personales y a implementar medidas técnicas de protección adecuadas.</p>
-      <p>Las empresas que no cumplan se exponen a sanciones de hasta <strong>20.000 UTM</strong> y daño reputacional. Datalert te permite conocer tu nivel de exposición actual y prepararte antes de la entrada en vigencia.</p>
-      <p>Nuestro monitoreo continuo detecta filtraciones de credenciales asociadas a tu dominio y te entrega reportes con la evidencia necesaria para documentar tu respuesta ante incidentes de seguridad.</p>
+      <p>Desde el <strong>1 de diciembre de 2026</strong> rige la <strong>Ley 21.719</strong>. Aplica a cualquier organización que trate datos personales de clientes, trabajadores o proveedores, y crea una Agencia que fiscaliza y sanciona. Las infracciones gravísimas pueden llegar a <strong>20.000 UTM</strong>.</p>
+      <p>Una credencial filtrada <strong>no es por sí sola una brecha</strong> que debas notificar. Pero es la forma más común de entrar a un sistema. Si la detectas a tiempo y la cambias, evitas que se convierta en una vulneración de los datos que tratas.</p>
+      <p>Datalert te ayuda en esa parte: detectar el riesgo antes, actuar rápido y dejar registro de lo que hiciste. Eso es parte de las medidas de seguridad que la ley pide.</p>
+      <p class="compliance">Datalert es una herramienta técnica y <strong>no reemplaza la asesoría legal</strong>. Para saber qué te exige la ley a ti, consulta con un especialista en protección de datos.</p>
     </div>
     <ul class="steps">
       <li class="step">
         <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <div class="step-content"><h4>Obligación de proteger</h4>
-        <p>Las organizaciones deben implementar medidas técnicas y organizativas para proteger los datos personales que tratan.</p></div>
+        <div class="step-content"><h4>Deber de seguridad</h4>
+        <p>Las organizaciones deben aplicar medidas técnicas y organizativas proporcionales al riesgo de los datos que tratan.</p></div>
       </li>
       <li class="step">
         <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
         <div class="step-content"><h4>Notificación de brechas</h4>
-        <p>Toda brecha que afecte datos personales debe ser notificada a la Agencia de Protección de Datos y a los titulares afectados.</p></div>
+        <p>Si se vulnera la seguridad de los datos que tratas, debes informarlo a la Agencia y, cuando hay riesgo para las personas, también a ellas.</p></div>
       </li>
       <li class="step">
         <div class="step-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
@@ -464,7 +548,7 @@ footer{border-top:1px solid var(--border);padding:1rem 1.5rem;font-size:.8rem;co
     </details>
     <details class="faq-item">
       <summary>¿Qué relación tiene Datalert con la Ley 21.719?</summary>
-      <p>La Ley 21.719 de Protección de Datos Personales exige a las organizaciones en Chile notificar brechas de seguridad y documentar su respuesta. Datalert ayuda a detectar estas brechas de forma temprana y genera reportes que sirven como evidencia de gestión.</p>
+      <p>La Ley 21.719 exige medidas de seguridad proporcionales y notificar las vulneraciones de datos personales. Una credencial filtrada no es por sí sola una brecha, pero es la puerta de entrada más común. Datalert te avisa a tiempo para cerrarla y deja registro de lo que hiciste. No reemplaza la asesoría legal.</p>
     </details>
     <details class="faq-item">
       <summary>¿Datalert expone datos sensibles?</summary>
